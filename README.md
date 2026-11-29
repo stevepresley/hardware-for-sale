@@ -26,20 +26,19 @@ Updated: 2026-10-22 23:40 UTC
 </table>
 
 I made a [repo on github](https://github.com/stevepresley/hardware-for-sale) for all of the images/reports/etc. below.
-
 # Pricing / shipping:
 
 All prices below are in USD, shipped/insured to lower 48. Alaska/Hawaii/territories please PM me for shipping cost. Canada - I'll ship to you, but be aware that there is a 50% tariff, so you'd be paying $200 USD on top of price, I don't control that, and will not drop the insured price just to save you the tariffs. EU/elsewhere- sorry, it's too much of a hassle/expensive to ship out of the US these days!
 
-Open to offers, or trades for nVidia 3060 12GB, 5060Ti/5070Ti/5080 16GB or 3090/3090ti/4090 24gb cards, AMD 12/16GB 7600XT or newer, or Intel B series cards. Would also be interested in 32gb LRDIMMS. PM me if you have something in mind.
+Open to offers, or trades for 2x32gb DDR4 DIMMS (Desktop not SO-DIMMS), pairs of 2x32gb DDR4 ECC LRDIMMS (server), nVidia 3060 12GB, 5060Ti/5070Ti/5080 16GB or 3090/3090ti/4090 24gb cards, AMD 12/16GB 7600XT or newer, or Intel B series cards. PM me if you have something in mind.
 
 ## What's for sale:
 
 - [Synology DS918+ system](https://github.com/stevepresley/hardware-for-sale#synology-ds918-system)
-- [Synology Surviellance Station Licenses](https://github.com/stevepresley/hardware-for-sale#synology-surviellance-station-licenses)
 
 
 SOLD:
+- [Synology Surviellance Station Licenses](https://github.com/stevepresley/hardware-for-sale#synology-surviellance-station-licenses) - ALL SOLD
 - [Cameras](https://github.com/stevepresley/hardware-for-sale#cameras) - ALL SOLD
 - [Drives for Sale](https://github.com/stevepresley/hardware-for-sale#drives-for-sale) - ALL SOLD
 - [Macbook Pro (2020) i7 32GB 1TB](https://github.com/stevepresley/hardware-for-sale#macbook-pro) - SOLD
@@ -64,14 +63,14 @@ Asking price: $400 USD
 
 The chassis serial number is intentionally REDACTED in photos. I have *not* upgraded to DSM 7.0, I will reset the system to stock, current DSM version after removing [Camera License Packs](https://github.com/stevepresley/hardware-for-sale#synology-surviellance-station-licenses) \- available as bundle pricing below.
 
-# Synology Surviellance Station Licenses
+--------------------------------------
+SOLD:
+
+# Synology Surviellance Station Licenses - SOLD
 
 (1) Camera license pack - 1 license (CLP1): $50. $45 w/ purchase of Synology. Delivery via secure note link (1) Camera license pack - 4 licesne (CLP4): $225. $200 w/ purchase of Synology. Delivery via secure note link
 
 
-
---------------------------------------
-SOLD:
 
 # Macbook Pro - SOLD
 
